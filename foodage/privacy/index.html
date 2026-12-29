@@ -50,6 +50,8 @@ code{overflow-wrap:anywhere}
 <tr><td>Only if you link your account with Google: the email address, name, web address of the profile photo and Google account ID from your Google account</td><td>To recognize your account when you sign in with Google</td></tr>
 <tr><td>Player name and avatar</td><td>To show you to other players</td></tr>
 <tr><td>Your factory layouts: buildings, machines, belts, the products in them, upgrades and looks</td><td>So friends can visit your factory</td></tr>
+<tr><td>Only if you link your account with Google: your saved game. It contains your progress, coins, tickets and a short marker that stops the same payment from being applied twice</td><td>Letting you open your save on another phone</td></tr>
+<tr><td>Ticket activity: tickets you earn with ships, spend on looks and buy with money, their dates, the Google order number of a purchase, a random ID for your saved game, when you first opened the game, and marks for unusual ticket increases</td><td>Verifying and delivering tickets you buy, preventing cheating</td></tr>
 <tr><td>Game statistics: age, number of lands, products found, masteries, total and weekly production, and the frame, title and badges you choose</td><td>Profile, leaderboard and preventing leaderboard cheating</td></tr>
 <tr><td>Friend requests, friendships and likes, with their dates</td><td>Friend list and like counts</td></tr>
 <tr><td>IP address, the software information the app sends when connecting, and sign-in and session refresh times</td><td>Keeping you signed in, security and troubleshooting</td></tr>
@@ -60,7 +62,7 @@ code{overflow-wrap:anywhere}
 <p>If you email us, we use your address and message only to reply and to handle your request.</p>
 
 <h2>Data that stays on your phone</h2>
-<p>Your saved game and settings are stored on your phone. Your session information is also kept there, in an encrypted file. When you play offline, nothing is sent to the server. The next time you connect, the latest state of your factory is sent.</p>
+<p>Your saved game and settings are stored on your phone. If you link your account with Google, a copy of your saved game is also kept on our server. If you switch to another Google account on the same phone, the previous account's save stays on your phone. Your session information is also kept there, in an encrypted file. When you play offline, nothing is sent to the server. The next time you connect, the latest state of your factory and your ticket activity are sent.</p>
 
 <h2>What other players can see</h2>
 <ul>
@@ -74,8 +76,8 @@ code{overflow-wrap:anywhere}
 <ul>
 <li><strong>Supabase:</strong> Provides our server and database on our behalf. Our database is in Frankfurt, Germany. <a href="https://supabase.com/privacy">Supabase privacy policy</a></li>
 <li><strong>Google Play:</strong> When you download the game from Google Play, Google processes data under its own policy and may show us information such as download numbers and crash reports. <a href="https://policies.google.com/privacy">Google privacy policy</a></li>
-<li><strong>Google sign-in:</strong> If you link your account, Google knows that you connected it to the game. We do not send your game data to Google.</li>
-<li><strong>Google Play payments:</strong> If you buy the developer a coffee or in-game tickets, Google takes the payment. We do not see your card details. Google shows us sales information such as the order number, date, amount and country. We do not match it with your game account. Your tickets, and a short marker that stops the same payment from being applied twice, are kept only in the saved game on your phone.</li>
+<li><strong>Google sign-in:</strong> If you link your account, Google knows that you connected it to the game. We do not send your game progress to Google.</li>
+<li><strong>Google Play payments:</strong> If you buy the developer a coffee or in-game tickets, Google takes the payment. We do not see your card details. Google shows us sales information such as the order number, date, amount and country. If you buy tickets, our server verifies the payment with Google and stores the order number with your game account. We do not match coffee payments with your account. Your tickets, and a short marker that stops the same payment from being applied twice, are kept in the saved game on your phone and, if you linked your account with Google, in its cloud copy.</li>
 <li><strong>Authorities:</strong> We may provide data when the law requires it.</li>
 </ul>
 <p>We do not give your data to anyone else.</p>
@@ -100,7 +102,7 @@ code{overflow-wrap:anywhere}
 </ol>
 <p>We may ask a question to confirm the account is yours, so that we do not delete someone else's. Once that is clear, we delete the account within 30 days and let you know.</p>
 </div>
-<p>Deleting the account removes your player name, avatar, friend code, factories, statistics, leaderboard record, friendships, likes, session records and, if you linked it, the information from Google. Your Google account itself is not deleted. This cannot be undone. You can also use the same address to ask us to delete only some of your data without deleting the account.</p>
+<p>Deleting the account removes your player name, avatar, friend code, factories, statistics, leaderboard record, ticket activity, friendships, likes, session records and, if you linked it, the information from Google. Your Google account itself is not deleted. This cannot be undone. You can also use the same address to ask us to delete only some of your data without deleting the account.</p>
 
 <h2>Security</h2>
 <p>The connection between the game and the server is encrypted with HTTPS. Database access rules prevent a player from changing another player's account. Even so, no system on the internet can be completely secure.</p>
