@@ -36,7 +36,7 @@ code{overflow-wrap:anywhere}
 <ul>
 <li>You do not need an email, phone number or real name to play. Linking your account with Google is optional. If you link it, Google sends your email address, name and the web address of your profile photo to our server.</li>
 <li>There are no ads. Optional gameplay analytics are off until you allow them on this device. If you agree, we use Supabase to associate your account ID with session times, active play time, game version, progress milestones, product output and sales, research outcomes, ship orders, mastery counts, in-game currency totals, frame rate statistics, the last five tracked gameplay action types, store views, purchase attempts and confirmations. The analytics reports do not contain payment details, purchase tokens or free text. We use these to measure returning players and identify difficult stages. We do not use them for advertising or penalties.</li>
-<li>Up to 64 session segments wait locally for delivery. Turn this off in Settings → About → Gameplay analytics to stop new collection and clear pending reports. Reports already sent are kept until account deletion or an earlier deletion request. See below for data deletion options.</li>
+<li>Up to 64 session segments wait locally for delivery. Turn this off in Settings → About → Gameplay analytics to stop new collection and clear pending reports. Each report already sent is deleted automatically once the last activity in its session is more than 90 days old. It is deleted sooner if you delete your account or ask us to delete it. See below for data deletion options.</li>
 <li>Buying the developer a coffee or in-game tickets is optional and paid through Google Play.</li>
 <li>We do not sell your data.</li>
 <li>Your player name, avatar and game statistics are visible to other players.</li>
@@ -90,7 +90,7 @@ code{overflow-wrap:anywhere}
 
 <h2>How long we keep data</h2>
 <ul>
-<li>We keep your account and the data linked to it until the account is deleted.</li>
+<li>We keep your account and the data linked to it until the account is deleted. Gameplay analytics reports are the exception: we delete them after 90 days.</li>
 <li>The IP address and software information of your latest session are kept with the session record and deleted with the account.</li>
 <li>Supabase keeps server logs for a short time. On our current service plan this is about one day.</li>
 <li>Sales records are kept in Google's system and are not removed when you delete your game account.</li>

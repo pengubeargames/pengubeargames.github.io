@@ -36,7 +36,7 @@ code{overflow-wrap:anywhere}
 <ul>
 <li>Oynamak için e-posta, telefon numarası veya gerçek ad gerekmez. Hesabını Google ile bağlamak isteğe bağlıdır. Bağlarsan Google e-posta adresini, adını ve profil fotoğrafının adresini sunucumuza iletir.</li>
 <li>Oyunda reklam yoktur. İsteğe bağlı oyun analizi bu cihazda izin verene kadar kapalıdır. İzin verirsen hesap kimliğinle birlikte oturum zamanlarını, aktif oyun süreni, sürümü, ilerleme adımlarını, üretim ve satış sayılarını, araştırma sonuçlarını, gemi siparişlerini, ustalıkları, oyun içi para toplamlarını, kare hızı istatistiklerini, izlenen son beş oyun eyleminin türünü, mağaza görüntülemelerini, satın alma girişimlerini ve onaylarını Supabase üzerinde tutarız. Analiz raporuna kart bilgisi, satın alma belirteci veya serbest metin almayız. Oyuncuların geri dönüşünü ve zorlandıkları aşamaları anlamak için kullanırız. Reklam veya ceza amacıyla kullanmayız.</li>
-<li>Cihazda gönderilmeyi bekleyen en fazla 64 oturum bölümü tutulur. Ayarlar → Hakkında → Oyun analizi bölümünden kapattığında yeni ölçümler durur ve bekleyen raporlar silinir. Gönderilmiş raporlar hesabın silinene veya daha önce silme talebinde bulunana kadar saklanır. Silme yolları aşağıda açıklanmıştır.</li>
+<li>Cihazda gönderilmeyi bekleyen en fazla 64 oturum bölümü tutulur. Ayarlar → Hakkında → Oyun analizi bölümünden kapattığında yeni ölçümler durur ve bekleyen raporlar silinir. Gönderilmiş her rapor, ait olduğu oturumun son etkinliği 90 günü geçince otomatik olarak silinir. Hesabını silersen veya silme talebinde bulunursan daha önce silinir. Silme yolları aşağıda açıklanmıştır.</li>
 <li>Geliştiriciye kahve ısmarlamak ve oyun içi bilet almak isteğe bağlıdır, Google Play üzerinden ödenir.</li>
 <li>Verilerini satmayız.</li>
 <li>Oyuncu adın, avatarın ve oyun istatistiklerin başka oyunculara görünür.</li>
@@ -90,7 +90,7 @@ code{overflow-wrap:anywhere}
 
 <h2>Verileri ne kadar saklarız</h2>
 <ul>
-<li>Hesabını ve ona bağlı verileri, hesap silinene kadar saklarız.</li>
+<li>Hesabını ve ona bağlı verileri, hesap silinene kadar saklarız. Oyun analizi raporları bunun dışındadır, onları 90 gün sonra sileriz.</li>
 <li>Son oturumun IP adresi ve yazılım bilgisi oturum kaydıyla birlikte durur, hesapla birlikte silinir.</li>
 <li>Supabase'in sunucu günlükleri kısa süre tutulur. Şu anki hizmet planımızda bu süre yaklaşık bir gündür.</li>
 <li>Satış kayıtları Google'ın sisteminde durur, oyundaki hesabını silince silinmez.</li>
